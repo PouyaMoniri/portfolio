@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pouya Moniri | Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+  <!-- Header -->
+  <header class="bg-white shadow-md sticky top-0 z-50">
+    <nav class="container mx-auto flex justify-between items-center p-4">
+      <h1 class="text-xl font-bold">Pouya Moniri</h1>
+      <ul class="flex space-x-6">
+        <li><a href="#about" class="hover:text-blue-600">About</a></li>
+        <li><a href="#projects" class="hover:text-blue-600">Projects</a></li>
+        <li><a href="#contact" class="hover:text-blue-600">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="container mx-auto flex flex-col items-center text-center py-16">
+    <img src="assets/avatar.png" alt="Profile Picture" class="w-32 h-32 rounded-full shadow-lg mb-6">
+    <h2 class="text-3xl font-bold mb-2">Hi, I'm Pouya 👋</h2>
+    <p class="text-lg text-gray-600">Frontend Developer | HTML, CSS, Tailwind</p>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="container mx-auto py-16">
+    <h3 class="text-2xl font-bold mb-4">About Me</h3>
+    <p class="text-gray-700 leading-relaxed">
+      🔭 I’m currently working on building my frontend skills <br>
+      🌱 I’m currently learning JavaScript and modern frameworks <br>
+      👯 I’m looking to collaborate on beginner-friendly open source projects <br>
+      💬 Ask me about HTML, CSS, and Tailwind basics <br>
+      ⚡ Fun fact: I can code longer when I have coffee ☕
+    </p>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="bg-gray-100 py-16">
+    <div class="container mx-auto">
+      <h3 class="text-2xl font-bold mb-6">Projects</h3>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Project Card -->
+        <div class="bg-white rounded-lg shadow-md p-4 hover:shadow-xl transition">
+          <h4 class="text-lg font-semibold mb-2">My First Project</h4>
+          <p class="text-gray-600">A simple landing page made with HTML & Tailwind.</p>
+          <a href="#" class="text-blue-600 hover:underline mt-2 inline-block">View Project →</a>
+        </div>
+        <!-- More projects later -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="container mx-auto py-16">
+    <h3 class="text-2xl font-bold mb-4">Contact</h3>
+    <p>📧 <a href="mailto:yourmail@example.com" class="text-blue-600">yourmail@example.com</a></p>
+    <p>💻 <a href="https://github.com/pouya-moniri" class="text-blue-600">GitHub</a></p>
+    <p>🔗 <a href="https://linkedin.com" class="text-blue-600">LinkedIn</a></p>
+  </section>
+
+  <footer class="bg-gray-200 py-4 text-center text-gray-600">
+    © 2025 Pouya Moniri. All Rights Reserved.
+  </footer>
+</body>
+</html>
